@@ -9,3 +9,5 @@ A two-player Connect Four game implemented in Java.
 
 ### Rock Paper Scissors
 A Rock Paper Scissors game with a computer opponent.
+### Nba Statistics 
+An nba stats website made a basic javafx and public nba APIs.
